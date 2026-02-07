@@ -1,0 +1,24 @@
+package packagename.AmazonProject;
+
+
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+public class ProductPage
+{WebDriver driver;
+	
+	public ProductPage(WebDriver driver)
+	{
+		PageFactory.initElements(driver, this);
+	}
+	@FindBy(id="add-to-cart-button")
+	WebElement addtocart;
+	public void addtocart()
+	{
+		addtocart.click();
+	}
+
+}
